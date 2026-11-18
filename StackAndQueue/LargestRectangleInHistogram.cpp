@@ -28,4 +28,4 @@ class LargestRectanleHistogram{
             }
             return ans;
         }
-}
+};

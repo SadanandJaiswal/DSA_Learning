@@ -84,7 +84,7 @@ public:
         // Space Complexity : O(n^2) for dp array
 
 
-        // Around the Center
+        // Expand Around Center
         for(int i=0; i<n; i++){
             // Odd length palindrome
             int left = i, right = i;
